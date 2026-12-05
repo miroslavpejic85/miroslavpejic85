@@ -50,6 +50,9 @@ MiroTalk empowers developers, startups, and enterprises to build **secure video 
 
 Get up and running in minutes. Head to the **[MiroTalk Documentation](https://docs.mirotalk.com)** for installation guides, API references, and deployment options.
 
+> [!TIP]
+> **Recommended for production: [Netcup Root Server](https://www.netcup.com/en/?ref=309627)**. Dedicated CPU cores, plenty of RAM, and fast storage at the best price-to-performance. It's our top pick for running MiroTalk in production.
+
 ---
 
 ## ☁️ Managed Cloud
