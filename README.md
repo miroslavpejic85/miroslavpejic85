@@ -74,7 +74,7 @@ Not sure which solution fits your needs? **[Compare all MiroTalk projects](https
 | Project | Description | Documentation | Live Demo |
 | --- | --- | --- | --- |
 | **[MiroTalk SFU](https://docs.mirotalk.com/sites/sfu)** | Scalable video conferencing (Selective Forwarding Unit) | [Docs](https://docs.mirotalk.com/mirotalk-sfu/) | [sfu.mirotalk.com](https://sfu.mirotalk.com) |
-| **[MiroTalk LK](https://docs.mirotalk.com/sites/lk)** | Simple video meetings powered by LiveKit | [Docs](https://docs.mirotalk.com/mirotalk-lk/) | [lk.mirotalk.com](https://lk.mirotalk.com) |
+| **[MiroTalk LK](https://docs.mirotalk.com/sites/lk)** | Simple video meetings powered by LiveKit | [Docs](https://docs.mirotalk.com/mirotalk-lk/) | [lk.miro.talk](https://lk.miro.talk) |
 | **[MiroTalk P2P](https://docs.mirotalk.com/sites/p2p)** | Lightweight peer-to-peer video calls | [Docs](https://docs.mirotalk.com/mirotalk-p2p/) | [p2p.mirotalk.com](https://p2p.mirotalk.com) |
 | **[MiroTalk RND](https://docs.mirotalk.com/sites/rnd)** | Random peer-to-peer video calls | [Docs](https://docs.mirotalk.com/mirotalk-rnd/) | [rnd.mirotalk.com](https://rnd.mirotalk.com) |
 | **[MiroTalk C2C](https://docs.mirotalk.com/sites/c2c)** | Cam-to-Cam WebRTC solution | [Docs](https://docs.mirotalk.com/mirotalk-c2c/) | [c2c.mirotalk.com](https://c2c.mirotalk.com) |
