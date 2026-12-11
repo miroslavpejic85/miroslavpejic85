@@ -82,7 +82,7 @@ Not sure which solution fits your needs? **[Compare all MiroTalk projects](https
 | **[MiroTalk BRO](https://docs.mirotalk.com/sites/bro)** | Broadcasting real-time communication | [Docs](https://docs.mirotalk.com/mirotalk-bro/) | [bro.mirotalk.com](https://bro.mirotalk.com) |
 | **[MiroTalk WEB](https://docs.mirotalk.com/sites/web)** | WebRTC room scheduler | [Docs](https://docs.mirotalk.com/mirotalk-web/) | [webrtc.mirotalk.com](https://webrtc.mirotalk.com) |
 | **[MiroTalk ADM](https://docs.mirotalk.com/sites/admin)** | Admin & monitoring tools | [Docs](https://docs.mirotalk.com/mirotalk-admin/) | [GitHub](https://github.com/miroslavpejic85/mirotalk-admin) |
-| **[MiroTalk DSK](https://github.com/miroslavpejic85/mirotalk-desktop)** | Native tray app to create or join meetings on your own MiroTalk servers | [Docs](https://docs.mirotalk.com/mirotalk-desktop/) | [Download](https://github.com/miroslavpejic85/mirotalk-desktop/releases/latest) |
+| **[MiroTalk DSK](https://github.com/miroslavpejic85/mirotalk-desktop)** | Desktop meeting launcher | [Docs](https://docs.mirotalk.com/mirotalk-desktop/) | [Download](https://github.com/miroslavpejic85/mirotalk-desktop/releases/latest) |
 
 Our WebRTC platforms are **self-hosted and customizable**, available under **AGPLv3 or a commercial license**.
 
