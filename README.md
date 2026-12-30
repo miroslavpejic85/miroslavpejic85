@@ -59,7 +59,7 @@ Get up and running in minutes. Head to the **[MiroTalk Documentation](https://do
 
 Prefer a hosted solution? **[MiroTalk Cloud](https://cloud.mirotalk.com)** provides secure, browser-based meetings without server setup or maintenance. Schedule rooms, invite participants with a link, and start meetings directly from your browser.
 
-[![MiroTalk Cloud demo: create a meeting type, guests pick a time, it lands on your dashboard, meet right in the browser](./assets/mirotalk-cloud.gif)](https://cloud.mirotalk.com "Try MiroTalk Cloud")
+[![MiroTalk Cloud dashboard on desktop and mobile](./assets/mirotalk-cloud.png)](https://cloud.mirotalk.com "Try MiroTalk Cloud")
 
 👉 **[Start free](https://cloud.mirotalk.com)** · **[View pricing](https://cloud.mirotalk.com/pricing)**
 
